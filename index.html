@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KGF Live Studio | Stream gameplay on YouTube</title>
+  <meta name="description" content="Control your YouTube livestream from Android with KGF Live Studio. Explore stream formats, audio controls, overlays and live chat.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KGF Live Studio">
+  <meta property="og:description" content="Stream your gameplay. Go live on YouTube.">
+  <meta property="og:image" content="assets/images/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8m-4-4v4"/></symbol>
+    <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a8 8 0 0 1-8 8H8l-5 3V8a5 5 0 0 1 5-5h5a8 8 0 0 1 8 8Z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 14 4-4m-6 6-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0m2 1 2-2a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0" transform="translate(1 0)"/></symbol>
+    <symbol id="i-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 7a7 7 0 0 0 0 10m8-10a7 7 0 0 1 0 10M5 4a11 11 0 0 0 0 16M19 4a11 11 0 0 1 0 16"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 6 3-6 3Z"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 3 7M4 5v6h6"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><img src="assets/images/kgf-logo.webp" alt="" width="42" height="42"><span><b>KGF</b><small>LIVE STUDIO</small></span></a>
+      <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#showcase">3D Showcase</a><a href="#how-it-works">How it works</a><a class="mobile-download" href="#download">Android</a>
+      </nav>
+      <a class="nav-download" href="#download">Android <svg class="icon"><use href="#i-up"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-light" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span class="signal"></span> ANDROID STREAMING STUDIO</p>
+          <h1 aria-label="Stream your gameplay. Go live on YouTube."><span class="hero-line">STREAM YOUR</span><span class="hero-line">GAMEPLAY.</span><span class="hero-line accent">GO LIVE ON</span><span class="hero-line accent">YOUTUBE.</span></h1>
+          <p class="hero-description">Control your YouTube livestream from your Android phone with KGF Live Studio. Configure your stream, manage overlays and monitor your live experience.</p>
+          <div class="actions">
+            <a class="button primary" href="#download"><svg class="icon"><use href="#i-download"/></svg> Download for Android</a>
+            <a class="button secondary" href="#features">Explore Features <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+          <p class="debug-note">Local preview includes a debug APK.</p>
+        </div>
+        <div class="hero-art">
+          <div class="orbit" aria-hidden="true"></div>
+          <span class="art-label">FIG. 01 / DEVICE VIEW</span>
+          <div class="device-scene" data-device="hero">
+            <div class="device-fallback" aria-hidden="true">
+              <div class="device-screen">
+                <div class="screen-status">9:41 <span>▰</span></div>
+                <div class="screen-brand"><img src="assets/images/kgf-icon.png" alt=""><b>Live Studio</b></div>
+                <small>STREAM PREVIEW</small>
+                <div class="screen-art"><img src="assets/images/arena.svg" alt=""><i>LIVE</i></div>
+                <strong>Game stream</strong><small>YouTube Live · Landscape</small>
+                <div class="screen-setting"><small>STREAM QUALITY</small><b>Stream settings</b></div>
+                <b>Audio mixer</b><div class="screen-setting"><small>Microphone</small><small>Game audio</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-panel live-panel glass red-glass"><span class="live-dot"></span> YouTube LIVE</div>
+          <div class="float-panel audio-float glass cobalt-glass"><svg class="icon"><use href="#i-audio"/></svg><span>AUDIO MIX</span></div>
+          <span class="art-caption">ILLUSTRATIVE INTERFACE</span>
+        </div>
+      </div>
+      <div class="wrap hero-foot"><a href="#features">SCROLL TO EXPLORE <svg class="icon"><use href="#i-arrow"/></svg></a><span>KGF LIVE STUDIO / PRODUCT EXPERIENCE</span></div>
+    </section>
+
+    <section class="intro section" id="features">
+      <div class="wrap intro-grid">
+        <p class="kicker"><span>01</span> / PRODUCT OVERVIEW</p>
+        <div data-reveal><h2>Your Android broadcast studio.</h2><p>Bring stream setup, audio controls, overlays and live chat together on your phone for YouTube broadcasts.</p></div>
+      </div>
+    </section>
+
+    <section class="section showcase" id="showcase">
+      <div class="wrap showcase-grid">
+        <div class="showcase-stage">
+          <span class="art-label">FIG. 02 / PRODUCT VIEW</span><div class="orbit" aria-hidden="true"></div>
+          <div class="device-scene" data-device="showcase"><div class="device-fallback" aria-hidden="true">
+            <div class="device-screen"><div class="screen-status">9:41 <span>▰</span></div><div class="screen-brand"><img src="assets/images/kgf-icon.png" alt=""><b>Live Studio</b></div><small>STREAM PREVIEW</small><div class="screen-art"><img src="assets/images/arena.svg" alt="" loading="lazy"><i>LIVE</i></div><strong>Game stream</strong><div class="screen-setting"><small>STREAM QUALITY</small><b>Stream settings</b></div><b>Audio mixer</b></div>
+          </div></div>
+        </div>
+        <div class="showcase-copy" data-reveal>
+          <p class="kicker"><span>02</span> / DEVICE VIEW</p>
+          <h2>Explore the studio.</h2>
+          <p>Switch between interface concepts or rotate the device to examine the streaming controls.</p>
+          <div class="mode-controls" aria-label="Device interface">
+            <button type="button" data-mode="stream" aria-pressed="true">Stream</button>
+            <button type="button" data-mode="audio" aria-pressed="false">Audio</button>
+            <button type="button" data-mode="chat" aria-pressed="false">Chat</button>
+          </div>
+          <div class="rotate-controls glass subtle-glass">
+            <button type="button" data-rotate="-1" aria-label="Rotate left"><svg class="icon"><use href="#i-rotate"/></svg></button>
+            <button type="button" data-rotate="0">Reset</button>
+            <button type="button" data-rotate="1" aria-label="Rotate right"><svg class="icon flip"><use href="#i-rotate"/></svg></button>
+          </div>
+          <small>Illustrative interface concept</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section streaming" id="youtube-live">
+      <div class="wrap split">
+        <div class="section-copy" data-reveal><p class="kicker"><span>03</span> / YOUTUBE LIVE</p><h2>Broadcast from your phone.</h2><p>Connect your YouTube account and configure a live broadcast from the Android studio.</p></div>
+        <div class="preview-window glass clear-glass" data-reveal>
+          <div class="window-bar"><span><i class="live-dot"></i> STREAM PREVIEW</span><span>16:9</span></div>
+          <div class="landscape"><img src="assets/images/arena.svg" loading="lazy" alt="Illustrated racing environment in a stream preview"><span class="live-tag">LIVE</span></div>
+          <div class="window-foot"><span>YouTube Live</span><span>Interface concept</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section formats" id="formats">
+      <div class="wrap">
+        <div class="section-heading" data-reveal><div><p class="kicker"><span>04</span> / STREAM FORMATS</p><h2>Two ways to frame live.</h2></div><p>Choose a vertical Shorts composition or a landscape long-form broadcast.</p></div>
+        <div class="format-stage" data-format="shorts">
+          <div class="format-portrait"><img src="assets/images/arena.svg" loading="lazy" alt="Vertical stream illustration"><span>9:16</span></div>
+          <div class="format-landscape"><img src="assets/images/arena.svg" loading="lazy" alt="Landscape stream illustration"><span>16:9</span></div>
+        </div>
+        <div class="format-controls mode-controls" aria-label="Compare stream formats">
+          <button type="button" data-format-select="shorts" aria-pressed="true"><svg class="icon"><use href="#i-phone"/></svg> Shorts Live</button>
+          <button type="button" data-format-select="long" aria-pressed="false"><svg class="icon"><use href="#i-screen"/></svg> Long-form Live</button>
+        </div>
+        <p class="format-description" aria-live="polite">Shorts Live uses a vertical 9:16 composition.</p>
+      </div>
+    </section>
+
+    <section class="section audio-section" id="smart-audio">
+      <div class="wrap split reverse">
+        <div class="section-copy" data-reveal><p class="kicker"><span>05</span> / SMART AUDIO</p><h2>Balance the mix.</h2><p>Adjust microphone and eligible game or media playback levels. Android limits which apps can be captured. Independent Discord voice-call capture is not supported.</p></div>
+        <div class="control-panel glass cobalt-glass" data-reveal>
+          <div class="panel-title"><svg class="icon"><use href="#i-audio"/></svg><b>Audio mixer</b></div>
+          <label class="control-row">Microphone <input type="checkbox" checked aria-label="Microphone enabled"></label>
+          <label class="volume-row">Game / media volume <output id="volume-value">75%</output><input id="volume" type="range" min="0" max="100" value="75"></label>
+          <div class="meter" aria-hidden="true"></div><small>Interactive interface concept</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section overlays" id="overlays">
+      <div class="wrap split">
+        <div class="section-copy" data-reveal><p class="kicker"><span>06</span> / CUSTOM OVERLAYS</p><h2>Layer your stream.</h2><p>Incorporate image and video overlays into your broadcast composition.</p></div>
+        <div class="overlay-preview" data-reveal><img src="assets/images/arena.svg" loading="lazy" alt="Illustrative stream with an overlay"><span class="overlay-label glass clear-glass"><svg class="icon"><use href="#i-layers"/></svg> Image overlay</span><small>INTERFACE CONCEPT</small></div>
+      </div>
+    </section>
+
+    <section class="section widget-section" id="live-widget">
+      <div class="wrap split reverse">
+        <div class="section-copy" data-reveal><p class="kicker"><span>07</span> / FLOATING LIVE WIDGET</p><h2>Controls within reach.</h2><p>Keep live controls, audio settings and chat access close while you play.</p></div>
+        <div class="widget-preview" data-reveal><img src="assets/images/arena.svg" loading="lazy" alt="Game scene behind floating controls">
+          <div class="widget-bar glass clear-glass"><span><i class="live-dot"></i> LIVE</span><span><svg class="icon"><use href="#i-audio"/></svg> Audio</span><span><svg class="icon"><use href="#i-chat"/></svg> Chat</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section chat-section" id="live-chat">
+      <div class="wrap split">
+        <div class="section-copy" data-reveal><p class="kicker"><span>08</span> / YOUTUBE LIVE CHAT</p><h2>Follow the conversation.</h2><p>Read live messages, see unread indicators and keep a comment pinned in the chat view.</p></div>
+        <div class="control-panel glass deep-glass chat-panel" data-reveal>
+          <div class="panel-title"><svg class="icon"><use href="#i-chat"/></svg><b>Live chat</b><span class="unread">Unread</span></div>
+          <p class="chat-message"><b>Viewer A</b><span>That track looks amazing!</span></p>
+          <p class="chat-message"><b>Viewer B</b><span>Great run!</span></p>
+          <button class="pin-control" type="button" aria-pressed="true">Comment pinned</button><small>Illustrative messages</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how-it-works">
+      <div class="wrap">
+        <div class="section-heading" data-reveal><div><p class="kicker"><span>09</span> / GETTING STARTED</p><h2>From setup to live.</h2></div></div>
+        <div class="steps">
+          <article data-reveal><div class="step-top"><svg class="icon"><use href="#i-link"/></svg><span>01</span></div><h3>Connect</h3><p>Connect your YouTube account to prepare your channel.</p></article>
+          <article data-reveal><div class="step-top"><svg class="icon"><use href="#i-sliders"/></svg><span>02</span></div><h3>Configure</h3><p>Choose a format, audio sources and overlays.</p></article>
+          <article data-reveal><div class="step-top"><svg class="icon"><use href="#i-live"/></svg><span>03</span></div><h3>Go live</h3><p>Start your broadcast and follow the live chat.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section profiles" id="people">
+      <div class="wrap profile-list">
+        <article class="profile developer" data-reveal><div class="monogram" aria-hidden="true">JJ</div><div><p class="kicker">DEVELOPER</p><h2>J Jebin</h2><p>AI Engineer</p><a href="https://www.instagram.com/constantine.hell/" target="_blank" rel="noreferrer">@constantine.hell <svg class="icon"><use href="#i-up"/></svg></a></div></article>
+        <article class="profile creator" data-reveal><div class="monogram" aria-hidden="true">KG</div><div><p class="kicker">CREATOR</p><h2>Kutty_Gopi</h2><p>YouTube channel</p><a href="https://www.youtube.com/@KUTTY_GOPI_100k" target="_blank" rel="noreferrer">Visit YouTube <svg class="icon"><use href="#i-up"/></svg></a></div></article>
+      </div>
+    </section>
+
+    <section class="download wrap" id="download">
+      <div class="download-panel" data-reveal><p class="kicker"><svg class="icon"><use href="#i-phone"/></svg> ANDROID APP</p><h2>Ready to go live?</h2><p>Bring your next stream to life with KGF Live Studio.</p>
+        <a class="button primary" href="assets/downloads/androidApp-debug.apk" download><svg class="icon"><use href="#i-download"/></svg> Download for Android</a>
+        <p class="debug-note">Debug APK for local testing. A release build is required before launch.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <a class="brand" href="#top"><img src="assets/images/kgf-logo.webp" alt="" width="36" height="36"><span><b>KGF</b><small>LIVE STUDIO</small></span></a>
+    <nav aria-label="Footer"><a href="#features">Features</a><a href="#download">Download</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms and Conditions</a></nav>
+  </div></footer>
+</body>
+</html>
